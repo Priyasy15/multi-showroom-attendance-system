@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<h2>Attendance Management</h2>
+
+<div class="controls">
+    <div>
+        <label>Select Date</label><br>
+        <input type="date" id="datePicker">
+    </div>
+
+    <div>
+        <label>Select Showroom</label><br>
+        <select id="showroomSelect">
+            <option value="">--Select--</option>
+            <option value="A">Showroom A</option>
+            <option value="B">Showroom B</option>
+            <option value="C">Showroom C</option>
+        </select>
+    </div>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Employee</th>
+            <th>Status</th>
+            <th>Comment</th>
+        </tr>
+    </thead>
+    <tbody id="employeeTable"></tbody>
+</table>
+
+<br>
+
+<button class="primary-btn" onclick="saveAttendance()">Save Attendance</button>
+<button class="secondary-btn" onclick="goToReport()">Generate Report</button>
+
+</div>
+<script src="attendance.js"></script>
+</body>
+
+</html>
